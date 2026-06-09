@@ -1,0 +1,71 @@
+/* ------------ رنگ‌های اصلی ------------ */
+:root {
+    --color-primary: #0A2540; /* آبی تیره */
+    --color-primary-light: #1E3A5F; /* آبی تیره‌تر برای هاور یا جداساز */
+    --color-accent: #D4AF37; /* طلایی */
+    --color-accent-dark: #a08a2e; /* طلایی تیره‌تر برای هاور */
+    --color-background: #f8f9fa; /* زمینه روشن */
+    --color-text-muted: #6c757d; /* متن کم‌رنگ */
+    --color-white: #ffffff;
+    --color-black: #000000;
+}
+
+/* ------------ کلاس‌های سفارشی بر اساس رنگ‌ها ------------ */
+
+/* برای پس‌زمینه و متن */
+.bg-primary-custom {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+.text-primary-custom {
+    color: var(--color-primary);
+}
+.text-accent-custom {
+    color: var(--color-accent);
+}
+.text-muted-custom {
+    color: var(--color-text-muted);
+}
+
+/* برای دکمه‌ها */
+.btn-primary-custom {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    transition: background-color 0.3s ease;
+}
+.btn-primary-custom:hover {
+    background-color: var(--color-primary-light);
+    color: var(--color-white);
+}
+
+.btn-accent-custom {
+    background-color: var(--color-accent);
+    color: var(--color-primary);
+    /*متنتیرهرویطلایی*/border: none;
+    transition: background-color 0.3s ease;
+    -webkit-transition: background-color 0.3s ease;
+    -moz-transition: background-color 0.3s ease;
+    -ms-transition: background-color 0.3s ease;
+    -o-transition: background-color 0.3s ease;
+}
+.btn-accent-custom:hover {
+    background-color: var(--color-accent-dark);
+    color: var(--color-primary);
+}
+
+/* دکمه با حاشیه روشن (مثل دکمه درباره ما در صفحه اصلی) */
+.btn-outline-light {
+    border-color: var(--color-white);
+    color: var(--color-white);
+    transition: all 0.3s ease;
+}
+.btn-outline-light:hover {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+}
+
+/* برای خط جداکننده */
+.border-primary-custom {
+    border-color: var(--color-primary) !important;
+}
